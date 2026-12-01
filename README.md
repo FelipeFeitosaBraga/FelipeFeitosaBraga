@@ -1,14 +1,16 @@
 ### Olá! Eu sou o Felipe F. Braga 👋
  
-Estudante do 6º semestre de **Desenvolvimento de Software** na Fatec Cotia e profissional na **Azure Sistemas**, onde transformo processos técnicos de suporte em ferramentas automatizadas, seguras e documentadas.
+**Analista de Suporte Técnico** na **ConstruHub**, atendendo clientes do ERP **Azure Sistemas** (N1/N2), e formado em **Desenvolvimento de Software** pela Fatec Cotia.
  
-Gosto de problemas reais: preparar servidores, atualizar sistemas sem quebrar nada e deixar tudo fácil de usar para quem está na ponta.
+No dia a dia resolvo incidentes de Windows, Linux, redes, impressoras, notas fiscais e regras de negócio do ERP, e treino clientes e a equipe interna. Com o desenvolvimento, transformo esses processos de suporte em ferramentas automatizadas, seguras e documentadas.
+ 
+📍 Cotia, SP · aberto a oportunidades presenciais, híbridas ou remotas
  
 ---
  
 #### 🔧 Destaque: HubCMSYS
  
-Hub interno que reúne os processos técnicos mais complexos do suporte do CMSYS, sistema da Azure Sistemas:
+Hub que idealizei e conduzo para reunir os processos técnicos mais complexos do suporte ao CMSYS, o ERP da Azure Sistemas:
  
 - **Preparação de servidor em 10 etapas:** rede, firewall, SQL Server, restauração de banco, portal e instalação, com execução repetível e retomada em caso de falha.
 - **Atualização do sistema no cliente:** backup antes de mudar, troca apenas do que tem versão nova e rollback automático.
@@ -61,6 +63,13 @@ Hub interno que reúne os processos técnicos mais complexos do suporte do CMSYS
 <img alt="Postman" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg"/>&nbsp;
 <img alt="Figma" height="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg"/>
  
+---
+ 
+#### 🎓 Formação
+ 
+- **Desenvolvimento de Software**, Fatec Cotia (2022 a 2025)
+- **Qualificação Profissional Desenvolvedor Front-end**, Centro Paula Souza (2025)
+- **Qualificação Profissional Desenvolvedor para Dispositivos Móveis**, Centro Paula Souza (2025)
 ---
  
 #### 📫 Contato
